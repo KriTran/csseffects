@@ -1,0 +1,36 @@
+@keyframes bounceIn {
+    0% {
+        transform: scale(0.1);
+    }
+    60% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(0.8);
+    }
+}
+.bounce-in {
+    animation-duration: 3s;
+    animation-name: bounceIn;
+}
+
+/* at 0% the image will scale to 0.1, at 60% the image will scale to 1,
+   at 100% the image will scale to 0.8, and then the image will go back to normal.
+    this creates a bounce motion. */
+
+button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 1s ease-out, transform 1s ease-out;
+}
+button:hover {
+    background-color: lightgreen;
+    transform: scale(1.1);
+}
+
+/* when hovering over the button, the background color changes to light green
+   and scales to 1.1 . */
+   
+a:hover {
+    color:#FFA500;
+}
